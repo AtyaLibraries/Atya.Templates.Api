@@ -1,0 +1,259 @@
+{
+  "version": 2,
+  "dependencies": {
+    "net10.0": {
+      "Atya.Application.Idempotency": {
+        "type": "Direct",
+        "requested": "[2.0.0, )",
+        "resolved": "2.0.0",
+        "contentHash": "ZJN0U4BnHTFti2nqiRXYvXsAzASzGl07rAhDmpV/9mecKksxQHsi6AloPYYGXmApAVPw+A/6alYULYYmX7/w0w==",
+        "dependencies": {
+          "Atya.Foundation.Guards": "1.1.0",
+          "Atya.Foundation.Results": "1.2.0"
+        }
+      },
+      "Atya.Application.Mediator": {
+        "type": "Direct",
+        "requested": "[2.0.1, )",
+        "resolved": "2.0.1",
+        "contentHash": "s63I1OKCS2qRF85rs8Ek1luA+D2vfll08S+xIYWUDMTtop6px4opr+w60YZ0MFFCOfBHahsBPzOnn4PLL7UTTw==",
+        "dependencies": {
+          "Atya.Foundation.Guards": "1.1.0",
+          "Atya.Foundation.Results": "1.2.0"
+        }
+      },
+      "Atya.Data.Pagination": {
+        "type": "Direct",
+        "requested": "[1.1.0, )",
+        "resolved": "1.1.0",
+        "contentHash": "I+n0ePvwy+tpy9crpw1oOeL7ytDENbp+kjxjJQRKaaP22FmLEyq99NJyDmiVQTI4FYEGh3gLuXbPAlhQ/5h2JQ==",
+        "dependencies": {
+          "Atya.Foundation.Guards": "1.1.0",
+          "Atya.Foundation.Results": "1.2.0"
+        }
+      },
+      "Atya.Diagnostics.Logging": {
+        "type": "Direct",
+        "requested": "[1.0.3, )",
+        "resolved": "1.0.3",
+        "contentHash": "ZFR8UuuL31BXM2eINwmC1aTeMKEZNNfZEastP0JNsCRdzd7fWHRAdSZucsYEobrKFyz7Te3Yu29q5k7xOKrnCw==",
+        "dependencies": {
+          "Atya.Foundation.Guards": "1.0.2"
+        }
+      },
+      "Atya.Diagnostics.Metrics": {
+        "type": "Direct",
+        "requested": "[1.0.2, )",
+        "resolved": "1.0.2",
+        "contentHash": "efLXMlTYMPwKRiPzoBUeCyzIlWAfu2O+NzwYMGI2H3UKCc5oja9Tts9HqRe0Mk4wXeVBlHwOHjkQYbuFd1F8QA==",
+        "dependencies": {
+          "Atya.Foundation.Guards": "1.0.0"
+        }
+      },
+      "Atya.Diagnostics.Observation": {
+        "type": "Direct",
+        "requested": "[1.0.2, )",
+        "resolved": "1.0.2",
+        "contentHash": "kuIS2RcYyn6zguHmpe962Xyu4FpMdfsMYHSAi6XI3CZYZsMCdW3obKRvak9aPTI5RXkJ1HrgDOB+iqD19BsI9Q==",
+        "dependencies": {
+          "Atya.Diagnostics.Logging": "1.0.3",
+          "Atya.Diagnostics.Metrics": "1.0.2",
+          "Atya.Diagnostics.Tracing": "1.1.0",
+          "Atya.Foundation.Guards": "1.1.0"
+        }
+      },
+      "Atya.Diagnostics.OpenTelemetry": {
+        "type": "Direct",
+        "requested": "[2.0.1, )",
+        "resolved": "2.0.1",
+        "contentHash": "v/bQrt6X5oMcehOCHcyqxtCGSA8LxsFZTgDT1T+Nyyvcq85PBeRK7H8oPbvumvaFtM5ei93cISmpqazJpP47lg==",
+        "dependencies": {
+          "Atya.Diagnostics.Observation": "1.0.2",
+          "Atya.Foundation.Guards": "1.1.0",
+          "OpenTelemetry": "1.15.3",
+          "OpenTelemetry.Exporter.Console": "1.15.3",
+          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.15.3",
+          "OpenTelemetry.Extensions.Hosting": "1.15.3",
+          "OpenTelemetry.Instrumentation.AspNetCore": "1.15.2",
+          "OpenTelemetry.Instrumentation.Http": "1.15.1",
+          "OpenTelemetry.Instrumentation.Runtime": "1.15.1",
+          "OpenTelemetry.Instrumentation.SqlClient": "1.15.2"
+        }
+      },
+      "Atya.Diagnostics.Tracing": {
+        "type": "Direct",
+        "requested": "[1.2.0, )",
+        "resolved": "1.2.0",
+        "contentHash": "3ND6y5TP3F6eQhL9WorLUkRX5yq7HBnfBDEhVBSZL82qFeeXYs9AeBX62DIYpgp0Kuli0GirA9E4hBx1w1RvYA==",
+        "dependencies": {
+          "Atya.Foundation.Guards": "1.1.0"
+        }
+      },
+      "Atya.Errors.Exceptions": {
+        "type": "Direct",
+        "requested": "[1.1.0, )",
+        "resolved": "1.1.0",
+        "contentHash": "mmdf4Gj9w2L5L4XhGRkdFUqKRdPRdQUaQntnAjtzhQWvWmh26AdNDLeVvb2UcqJDISgl+UoeBQkH7Un6Vb8gVQ==",
+        "dependencies": {
+          "Atya.Foundation.Guards": "1.1.0"
+        }
+      },
+      "Atya.Errors.ProblemDetails": {
+        "type": "Direct",
+        "requested": "[2.0.0, )",
+        "resolved": "2.0.0",
+        "contentHash": "C9+R2ujl7GIBmuQfrRZRumV0pfLgtOQz4Wc9/8zT/+w7umddUXLzojJhj9VueOhOKSwhVeUEkv4KlOcmReo8fQ==",
+        "dependencies": {
+          "Atya.Errors.Exceptions": "1.0.0",
+          "Atya.Foundation.Guards": "1.1.0",
+          "Atya.Foundation.Results": "1.2.0"
+        }
+      },
+      "Atya.Errors.Validation": {
+        "type": "Direct",
+        "requested": "[1.2.0, )",
+        "resolved": "1.2.0",
+        "contentHash": "oZfdaRckTp5a54QIvuu20lNV11CdPOVjg36dhSOSQJuf8OWrK7g+EXpP6t6Ck2H5fdDqV/vqoxIusIX4xWHiYA==",
+        "dependencies": {
+          "Atya.Errors.Exceptions": "1.0.0",
+          "Atya.Foundation.Guards": "1.0.0",
+          "Atya.Foundation.Results": "1.1.0"
+        }
+      },
+      "Atya.Foundation.Guards": {
+        "type": "Direct",
+        "requested": "[1.1.0, )",
+        "resolved": "1.1.0",
+        "contentHash": "AKdLrehqfdZjwgSzm3TkeOChzL934l28eraXaYyJEN3VNopVWa7/cVRAwFY7bs4UbwmnReYyczCnzM5mrVZQag=="
+      },
+      "Atya.Foundation.Primitives": {
+        "type": "Direct",
+        "requested": "[1.1.0, )",
+        "resolved": "1.1.0",
+        "contentHash": "NjzAnk9fgqMP4gy6smtbWNSut1s+2ZbPXaocK8jq/tqBZcKmwgkYfavy7cHM8ESxiNvZjrwtBj0rLDRqgV7UyA==",
+        "dependencies": {
+          "Atya.Foundation.Abstractions": "1.0.4",
+          "Atya.Foundation.Guards": "1.1.0"
+        }
+      },
+      "Atya.Foundation.Results": {
+        "type": "Direct",
+        "requested": "[1.3.0, )",
+        "resolved": "1.3.0",
+        "contentHash": "LOLiuQVVBQ5FaUvcqdUe+K3f5IEqe7kZ2mhHmIbmmuH8iuao2iD6AvjOHrLTtlgrec3zOB1pNL8xBE/Fq/bciQ=="
+      },
+      "Atya.Foundation.Serialization": {
+        "type": "Direct",
+        "requested": "[1.1.0, )",
+        "resolved": "1.1.0",
+        "contentHash": "bkTYD7guhzWm4EIDj6Dl1y9AjEjl/+AdDP8+uhnLYGv1G9ozB+QeqLR2CvS8ObZZjqIEWrut67WnPnJfO4DQSQ=="
+      },
+      "Atya.Web.HealthChecks": {
+        "type": "Direct",
+        "requested": "[1.1.0, )",
+        "resolved": "1.1.0",
+        "contentHash": "+/FSWWylOry6ViPowmahVmGY+9q8cWxK6xZFwc7VDoy/3x/zRt9K/1JNxWADY5viF8mZei4eZqlwth2cRXAcig==",
+        "dependencies": {
+          "Atya.Foundation.Guards": "1.0.2"
+        }
+      },
+      "Atya.Web.Middleware": {
+        "type": "Direct",
+        "requested": "[2.0.0, )",
+        "resolved": "2.0.0",
+        "contentHash": "9M1xUvC7nOY+DJXuXgncevjlQ1ngSMY8jyZqnsEKcuEYritn6N5WNHLAevPBP/OB7OqkQ/qXhqAVzq6AlzGmEA==",
+        "dependencies": {
+          "Atya.Diagnostics.Logging": "1.0.3",
+          "Atya.Diagnostics.Tracing": "1.2.0",
+          "Atya.Errors.ProblemDetails": "2.0.0",
+          "Atya.Foundation.Guards": "1.1.0"
+        }
+      },
+      "Atya.Foundation.Abstractions": {
+        "type": "Transitive",
+        "resolved": "1.0.4",
+        "contentHash": "tGwyFAY17vXv76ioyK9LSH8wd/uuPw6HDjXTGl4vlxN1Yuxd+tZMxxEpqFnhyQcqbiplMQTpEuimu3f5PZq8Sg=="
+      },
+      "OpenTelemetry.Api.ProviderBuilderExtensions": {
+        "type": "Transitive",
+        "resolved": "1.15.3",
+        "contentHash": "SYn0lqYDwLMWhv/zlNGsQcl2yX++yTumanX46bmOZE/ZDOd1WjPBO2kZaZgKLEZTZk48pavIFGJ6vOvxXgWVFQ==",
+        "dependencies": {
+          "OpenTelemetry.Api": "1.15.3"
+        }
+      },
+      "OpenTelemetry.Exporter.Console": {
+        "type": "Transitive",
+        "resolved": "1.15.3",
+        "contentHash": "QBGOoPwLHDXX+hXeUpspOjsqEn4vMkLw672QN+MzVWFBzjf625DdxLxhzowS1J/dRtW93U34rRbJec+4808fkg==",
+        "dependencies": {
+          "OpenTelemetry": "1.15.3"
+        }
+      },
+      "OpenTelemetry.Exporter.OpenTelemetryProtocol": {
+        "type": "Transitive",
+        "resolved": "1.15.3",
+        "contentHash": "FEXJepcseTGbATiCkUfP7ipoFEYYfl/0UmmUwi0KxCPg9PaUA8ab2P1LGopK+/HExasJ1ZutFhZrN6WvUIR23g==",
+        "dependencies": {
+          "OpenTelemetry": "1.15.3"
+        }
+      },
+      "OpenTelemetry.Instrumentation.AspNetCore": {
+        "type": "Transitive",
+        "resolved": "1.15.2",
+        "contentHash": "2nPd7r0ug/gd6/CNFL6Rlu+RSQ9WYGSGHAYQ1ssbSqyzKJpqTunfx2I/1O0WB5k+L0cyXbG4XVZpoSoUc3M7wg==",
+        "dependencies": {
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "[1.15.3, 2.0.0)"
+        }
+      },
+      "OpenTelemetry.Instrumentation.Http": {
+        "type": "Transitive",
+        "resolved": "1.15.1",
+        "contentHash": "vFO4Fj/dXkoVNGo/nhoGpO2zYQmZwr4jTID7oRGo+XlQ8LqksyZjUXQ4p39RfUvTID7IzzL8Qe71tW7CcAFymA==",
+        "dependencies": {
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "[1.15.3, 2.0.0)"
+        }
+      },
+      "OpenTelemetry.Instrumentation.Runtime": {
+        "type": "Transitive",
+        "resolved": "1.15.1",
+        "contentHash": "cpPwlUT5HXcLGPaIgsbSy0W9eFYAPGVbTP1p8/uyQ4Osvf5BJuPpEXE7crL09SmEd44r0DGNKDtsqxaAz0HxQw==",
+        "dependencies": {
+          "OpenTelemetry.Api": "[1.15.3, 2.0.0)"
+        }
+      },
+      "OpenTelemetry.Instrumentation.SqlClient": {
+        "type": "Transitive",
+        "resolved": "1.15.2",
+        "contentHash": "pRB84YJEXD121kygc6CtcF46dtLuTKIjphA2SJye32G4g2Xl3epkCrOcPCOAg4WDagCdMGa16Ge6PPVzFJZsAQ==",
+        "dependencies": {
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "[1.15.3, 2.0.0)"
+        }
+      },
+      "OpenTelemetry": {
+        "type": "CentralTransitive",
+        "requested": "[1.15.3, )",
+        "resolved": "1.15.3",
+        "contentHash": "N0i6WjPoHPbZyms1ugbDIFAJFuGlpeExJMU/+XSL0lQRUkg/D0utFkDoLXf8Z1km5B+xVZ2GyMXXiX8qdeNmPg==",
+        "dependencies": {
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.15.3"
+        }
+      },
+      "OpenTelemetry.Api": {
+        "type": "CentralTransitive",
+        "requested": "[1.15.3, )",
+        "resolved": "1.15.3",
+        "contentHash": "fX+fkCysfPut+qCcT3bKqyX4QN9Saf4CgX8HLOHywEVD+Xr7sULtfuypITpoDysjx8R59dn/3mWhgimMH8cm/g=="
+      },
+      "OpenTelemetry.Extensions.Hosting": {
+        "type": "CentralTransitive",
+        "requested": "[1.15.3, )",
+        "resolved": "1.15.3",
+        "contentHash": "u8n/W8yIlqv0BXZmvId1iVaeWXG42tGKdTkuLYg5g57Y/r9CeUNzqtrSHNdG5IoO8iPX79w3v+WsbAHgUQbfeg==",
+        "dependencies": {
+          "OpenTelemetry": "1.15.3"
+        }
+      }
+    }
+  }
+}

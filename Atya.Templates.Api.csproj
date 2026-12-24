@@ -1,0 +1,54 @@
+<Project>
+  <PropertyGroup>
+    <PackageType>Template</PackageType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <Import Project="Sdk.props" Sdk="Microsoft.NET.Sdk" />
+
+  <PropertyGroup>
+    <PackageId>Atya.Templates.Api</PackageId>
+    <Title>Atya API and Microservice Templates</Title>
+    <Authors>Arsen Asulyan</Authors>
+    <Company>Atya</Company>
+    <Description>dotnet new atya-api and atya-microservice: an ASP.NET Core 10 minimal API and a worker service on the published Atya packages, extracted from the Atya reference applications and kept equivalent to them by a contract test.</Description>
+    <PackageProjectUrl>https://github.com/AtyaLibraries/Atya.Templates.Api</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/AtyaLibraries/Atya.Templates.Api</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>PACKAGE_README.md</PackageReadmeFile>
+    <PackageTags>dotnet;template;api;microservice;worker;aspnetcore;outbox;net10</PackageTags>
+    <IsPackable>true</IsPackable>
+    <!-- A content-only package (symbols: none): no binary and no dependencies. -->
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <IncludeContentInPack>true</IncludeContentInPack>
+    <ContentTargetFolders>content</ContentTargetFolders>
+    <NoDefaultExcludes>true</NoDefaultExcludes>
+    <SuppressDependenciesWhenPacking>true</SuppressDependenciesWhenPacking>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
+    <EnableDefaultNoneItems>false</EnableDefaultNoneItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <MinVerTagPrefix>v</MinVerTagPrefix>
+    <NuGetAudit>true</NuGetAudit>
+    <NuGetAuditMode>all</NuGetAuditMode>
+    <NuGetAuditLevel>low</NuGetAuditLevel>
+    <!-- The central publisher restores this project in locked mode, so the lock file is committed. -->
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="templates/**/*"
+             Exclude="templates/**/bin/**;templates/**/obj/**;templates/**/.vs/**;templates/**/TestResults/**;templates/**/*.user" />
+    <None Include="PACKAGE_README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MinVer" VersionOverride="7.0.0" PrivateAssets="all" Condition="Exists('$(MSBuildThisFileDirectory).git')" />
+  </ItemGroup>
+
+  <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
+
+  <!-- A content-only package has nothing to compile; without this the compiler warns that it got no source files. -->
+  <Target Name="CoreCompile" />
+</Project>

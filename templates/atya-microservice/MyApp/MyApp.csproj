@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <IsPackable>false</IsPackable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <WarningsAsErrors>$(WarningsAsErrors);NU1605;NU1608;NU1107</WarningsAsErrors>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Atya.Application.Idempotency" />
+    <PackageReference Include="Atya.Diagnostics.Logging" />
+    <PackageReference Include="Atya.Diagnostics.Metrics" />
+    <PackageReference Include="Atya.Diagnostics.Observation" />
+    <PackageReference Include="Atya.Diagnostics.OpenTelemetry" />
+    <PackageReference Include="Atya.Diagnostics.Tracing" />
+    <PackageReference Include="Atya.Foundation.Guards" />
+    <PackageReference Include="Atya.Foundation.Results" />
+    <PackageReference Include="Atya.Foundation.Serialization" />
+    <PackageReference Include="Atya.Hosting.BackgroundServices" />
+    <PackageReference Include="Atya.Http.Client" />
+    <PackageReference Include="Atya.Messaging.Abstractions" />
+    <PackageReference Include="Atya.Messaging.InMemory" />
+    <PackageReference Include="Atya.Messaging.Outbox" />
+    <PackageReference Include="Atya.Web.HealthChecks" />
+  </ItemGroup>
+</Project>

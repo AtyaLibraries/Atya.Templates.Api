@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MyApp/MyApp.csproj" />
+<!--#if (tests) -->
+  <Project Path="MyApp.Tests/MyApp.Tests.csproj" />
+<!--#endif -->
+</Solution>

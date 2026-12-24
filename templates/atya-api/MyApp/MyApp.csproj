@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <IsPackable>false</IsPackable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <WarningsAsErrors>$(WarningsAsErrors);NU1605;NU1608;NU1107</WarningsAsErrors>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Atya.Application.Idempotency" />
+    <PackageReference Include="Atya.Application.Mediator" />
+    <PackageReference Include="Atya.Data.Pagination" />
+    <PackageReference Include="Atya.Diagnostics.Logging" />
+    <PackageReference Include="Atya.Diagnostics.Metrics" />
+    <PackageReference Include="Atya.Diagnostics.Observation" />
+    <PackageReference Include="Atya.Diagnostics.OpenTelemetry" />
+    <PackageReference Include="Atya.Diagnostics.Tracing" />
+    <PackageReference Include="Atya.Errors.Exceptions" />
+    <PackageReference Include="Atya.Errors.ProblemDetails" />
+    <PackageReference Include="Atya.Errors.Validation" />
+    <PackageReference Include="Atya.Foundation.Guards" />
+    <PackageReference Include="Atya.Foundation.Primitives" />
+    <PackageReference Include="Atya.Foundation.Results" />
+    <PackageReference Include="Atya.Foundation.Serialization" />
+    <PackageReference Include="Atya.Web.HealthChecks" />
+    <PackageReference Include="Atya.Web.Middleware" />
+  </ItemGroup>
+</Project>
