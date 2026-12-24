@@ -320,8 +320,8 @@
           "Atya.Application.Idempotency": "[2.0.0, )",
           "Atya.Application.Mediator": "[2.0.1, )",
           "Atya.Data.Pagination": "[1.1.0, )",
-          "Atya.Diagnostics.Logging": "[1.0.3, )",
-          "Atya.Diagnostics.Metrics": "[1.0.2, )",
+          "Atya.Diagnostics.Logging": "[1.1.0, )",
+          "Atya.Diagnostics.Metrics": "[1.1.0, )",
           "Atya.Diagnostics.Observation": "[1.0.2, )",
           "Atya.Diagnostics.OpenTelemetry": "[2.0.1, )",
           "Atya.Diagnostics.Tracing": "[1.2.0, )",
@@ -368,20 +368,20 @@
       },
       "Atya.Diagnostics.Logging": {
         "type": "CentralTransitive",
-        "requested": "[1.0.3, )",
-        "resolved": "1.0.3",
-        "contentHash": "ZFR8UuuL31BXM2eINwmC1aTeMKEZNNfZEastP0JNsCRdzd7fWHRAdSZucsYEobrKFyz7Te3Yu29q5k7xOKrnCw==",
+        "requested": "[1.1.0, )",
+        "resolved": "1.1.0",
+        "contentHash": "5NqBXf5wzJlL3y8lhitYA7NqZ7TA/RND4s+Ts7w5Fj+xPhsXPE9SdnthPZpCzSkpTlELP3W4H4T/szc8VgrzxQ==",
         "dependencies": {
-          "Atya.Foundation.Guards": "1.0.2"
+          "Atya.Foundation.Guards": "1.1.0"
         }
       },
       "Atya.Diagnostics.Metrics": {
         "type": "CentralTransitive",
-        "requested": "[1.0.2, )",
-        "resolved": "1.0.2",
-        "contentHash": "efLXMlTYMPwKRiPzoBUeCyzIlWAfu2O+NzwYMGI2H3UKCc5oja9Tts9HqRe0Mk4wXeVBlHwOHjkQYbuFd1F8QA==",
+        "requested": "[1.1.0, )",
+        "resolved": "1.1.0",
+        "contentHash": "muoo1SMcdaiolKCMSTaEVez5D2sMlV0o3WnMqXgL+ruEc9Vqhcuf3vvDV7URtI40S4MdQLHUiSuBbPJ5Yq4Viw==",
         "dependencies": {
-          "Atya.Foundation.Guards": "1.0.0"
+          "Atya.Foundation.Guards": "1.1.0"
         }
       },
       "Atya.Diagnostics.Observation": {

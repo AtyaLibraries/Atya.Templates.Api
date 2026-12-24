@@ -9,8 +9,8 @@
     <PackageVersion Include="Atya.Application.Idempotency" Version="2.0.0" />
     <PackageVersion Include="Atya.Application.Mediator" Version="2.0.1" />
     <PackageVersion Include="Atya.Data.Pagination" Version="1.1.0" />
-    <PackageVersion Include="Atya.Diagnostics.Logging" Version="1.0.3" />
-    <PackageVersion Include="Atya.Diagnostics.Metrics" Version="1.0.2" />
+    <PackageVersion Include="Atya.Diagnostics.Logging" Version="1.1.0" />
+    <PackageVersion Include="Atya.Diagnostics.Metrics" Version="1.1.0" />
     <PackageVersion Include="Atya.Diagnostics.Observation" Version="1.0.2" />
     <PackageVersion Include="Atya.Diagnostics.OpenTelemetry" Version="2.0.1" />
     <PackageVersion Include="Atya.Diagnostics.Tracing" Version="1.2.0" />
