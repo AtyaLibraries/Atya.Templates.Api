@@ -15,7 +15,7 @@
     <PackageVersion Include="Atya.Diagnostics.OpenTelemetry" Version="2.0.1" />
     <PackageVersion Include="Atya.Diagnostics.Tracing" Version="1.2.0" />
     <PackageVersion Include="Atya.Errors.Exceptions" Version="1.1.0" />
-    <PackageVersion Include="Atya.Errors.ProblemDetails" Version="2.0.0" />
+    <PackageVersion Include="Atya.Errors.ProblemDetails" Version="2.1.0" />
     <PackageVersion Include="Atya.Errors.Validation" Version="1.2.0" />
     <PackageVersion Include="Atya.Foundation.Guards" Version="1.1.0" />
     <PackageVersion Include="Atya.Foundation.Primitives" Version="1.1.0" />

@@ -326,7 +326,7 @@
           "Atya.Diagnostics.OpenTelemetry": "[2.0.1, )",
           "Atya.Diagnostics.Tracing": "[1.2.0, )",
           "Atya.Errors.Exceptions": "[1.1.0, )",
-          "Atya.Errors.ProblemDetails": "[2.0.0, )",
+          "Atya.Errors.ProblemDetails": "[2.1.0, )",
           "Atya.Errors.Validation": "[1.2.0, )",
           "Atya.Foundation.Guards": "[1.1.0, )",
           "Atya.Foundation.Primitives": "[1.1.0, )",
@@ -434,13 +434,13 @@
       },
       "Atya.Errors.ProblemDetails": {
         "type": "CentralTransitive",
-        "requested": "[2.0.0, )",
-        "resolved": "2.0.0",
-        "contentHash": "C9+R2ujl7GIBmuQfrRZRumV0pfLgtOQz4Wc9/8zT/+w7umddUXLzojJhj9VueOhOKSwhVeUEkv4KlOcmReo8fQ==",
+        "requested": "[2.1.0, )",
+        "resolved": "2.1.0",
+        "contentHash": "IaLORDx3dfnV0VlUEPQdS3lxlVTS6UyTKKQcOJp+z/nhczvz7y1l5Kybn7fO5NnaJwaVeZ+/jN/6dsudQa6qYw==",
         "dependencies": {
-          "Atya.Errors.Exceptions": "1.0.0",
+          "Atya.Errors.Exceptions": "1.1.0",
           "Atya.Foundation.Guards": "1.1.0",
-          "Atya.Foundation.Results": "1.2.0"
+          "Atya.Foundation.Results": "1.3.0"
         }
       },
       "Atya.Errors.Validation": {
