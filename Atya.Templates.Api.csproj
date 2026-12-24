@@ -49,6 +49,7 @@
 
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
 
-  <!-- A content-only package has nothing to compile; without this the compiler warns that it got no source files. -->
+  <!-- A content-only package has nothing to compile or copy; without this the compiler warns that it got no source files. -->
   <Target Name="CoreCompile" />
+  <Target Name="CopyFilesToOutputDirectory" />
 </Project>
