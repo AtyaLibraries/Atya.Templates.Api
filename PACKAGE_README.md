@@ -16,4 +16,6 @@ dotnet new install Atya.Templates.Api
 | `--tests` | `true` | Adds the test project (xUnit v3) |
 | `--skip-restore` | `false` | Do not restore after creating |
 
+How to keep an application current after generation: [docs/UPGRADING.md](https://github.com/AtyaLibraries/Atya.Templates.Api/blob/main/docs/UPGRADING.md).
+
 Generated apps reference exact, central package versions (`Directory.Packages.props`) and a pinned SDK (`global.json`); Renovate proposes the bumps. You need the .NET 10 SDK (10.0.404 or later). MIT licence.
